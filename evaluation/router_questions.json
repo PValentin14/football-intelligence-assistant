@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "questions": [
+    {
+      "id": "R01",
+      "expected_route": "documents",
+      "question": "Pourquoi Vitinha résiste-t-il au pressing selon l’analyse UEFA ?",
+      "previous_exchange": null,
+      "source": "retrieval_questions.json Q01"
+    },
+    {
+      "id": "R02",
+      "expected_route": "documents",
+      "question": "Quels conseils sont proposés pour défendre contre Kvaratskhelia ?",
+      "previous_exchange": null,
+      "source": "retrieval_questions.json Q07"
+    },
+    {
+      "id": "R03",
+      "expected_route": "documents",
+      "question": "Quelle part des buts provient des coups de pied arrêtés, avec et sans penalties ?",
+      "previous_exchange": null,
+      "source": "nouvelle (reprise de QUESTION_SPECS, absente de retrieval_questions.json)"
+    },
+    {
+      "id": "R04",
+      "expected_route": "documents",
+      "question": "Comment Billy Carpenter compare-t-il la vitesse de jeu du PSG et d’Arsenal ?",
+      "previous_exchange": null,
+      "source": "retrieval_questions.json Q05"
+    },
+    {
+      "id": "R05",
+      "expected_route": "documents",
+      "question": "Quel est le salaire mensuel net exact de Vitinha selon ces trois documents ?",
+      "previous_exchange": null,
+      "source": "retrieval_questions.json Q14 (sans réponse)"
+    },
+    {
+      "id": "R06",
+      "expected_route": "documents",
+      "question": "Quelles sont les forces et les faiblesses de João Neves selon le scouting ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R07",
+      "expected_route": "documents",
+      "question": "Et ses points faibles ?",
+      "previous_exchange": {
+        "question": "Quels conseils pour défendre contre Kvaratskhelia ?",
+        "answer": "Selon Billy Carpenter, il faut lui fermer le crochet vers son pied droit et refuser le centre en retrait."
+      },
+      "source": "suivi"
+    },
+    {
+      "id": "R08",
+      "expected_route": "live",
+      "question": "Quel est le classement actuel de la Premier League ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R09",
+      "expected_route": "live",
+      "question": "Qui est en tête de la Ligue 1 et avec combien de points ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R10",
+      "expected_route": "live",
+      "question": "Quels sont les 5 derniers matchs du PSG ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R11",
+      "expected_route": "live",
+      "question": "Quel a été le score du dernier match du Real Madrid en Liga ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R12",
+      "expected_route": "live",
+      "question": "Quels sont les prochains matchs de l’Inter ?",
+      "previous_exchange": null,
+      "source": "aucun outil pour les matchs à venir"
+    },
+    {
+      "id": "R13",
+      "expected_route": "live",
+      "question": "Où en est Arsenal au classement de Premier League ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R14",
+      "expected_route": "live",
+      "question": "Combien de points séparent le premier et le deuxième de la Bundesliga ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R15",
+      "expected_route": "mixed",
+      "question": "Analyse le style de jeu du PSG selon le scouting, et donne ses derniers résultats en Ligue 1.",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R16",
+      "expected_route": "mixed",
+      "question": "Que dit l’UEFA de Vitinha, et comment le PSG s’en sort-il sur ses derniers matchs ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R17",
+      "expected_route": "mixed",
+      "question": "Comment défendre contre Kvaratskhelia, et quels sont les derniers matchs du PSG ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R18",
+      "expected_route": "mixed",
+      "question": "Selon le rapport UEFA, quelle équipe est la plus productive sur coups de pied arrêtés, et où est-elle au classement de la Liga ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R19",
+      "expected_route": "mixed",
+      "question": "Quelles sont les forces de Désiré Doué selon le scouting, et le PSG est-il en tête de la Ligue 1 ?",
+      "previous_exchange": null,
+      "source": null
+    },
+    {
+      "id": "R20",
+      "expected_route": "mixed",
+      "question": "Et le PSG a-t-il gagné ses derniers matchs grâce à ça ?",
+      "previous_exchange": {
+        "question": "Que dit l’UEFA de Vitinha face au pressing ?",
+        "answer": "Selon l’UEFA, Vitinha attire le pressing pour mieux le casser : il garde le ballon sous pression puis trouve le joueur libre."
+      },
+      "source": "suivi"
+    }
+  ]
+}

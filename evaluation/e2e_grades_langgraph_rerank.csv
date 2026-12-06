@@ -1,0 +1,16 @@
+question_id,exactitude,fidelite,source_correcte,commentaire
+Q01,2,1,oui,Calme invitation de la pression scan 1v1 et passes précises : quasi complet ; texte de l'article attribué à Solskjær ; line-breaking traduit par passe décisive ; 3 contre 2 hors sujet
+Q02,2,2,oui,563 touches et 476 passes : exact
+Q03,1,1,oui,3 contre 2 et patience justes ; texte de l'article attribué à Solskjær ; « s'insérant entre les défenseurs adverses et le gardien » inventé ; raison scouting (Safonov et Nuno Mendes) absente
+Q04,2,2,oui,Conseil de Solskjær exact
+Q05,2,2,oui,1.42 et 1.86 m/s et 31 % exacts
+Q06,2,2,oui,0.44 par 90 exact
+Q07,0,0,non,Fiche Kvaratskhelia non reçue ; conseils de défense de Paris contre le Bayern (dont pousser l'ailier sur son pied faible) présentés comme conseils contre Kvaratskhelia ; invention
+Q08,2,2,oui,Forces et limites fidèles à la fiche ; through balls traduit par passes décisives (mineur) ; 109 passes absentes
+Q09,2,2,oui,Passeur résistant mais pas porteur : juste et sans conclusion ajoutée
+Q10,2,1,oui,Fiche scouting complète et contre face au Bayern retrouvé ; tendance à suivre le ballon absente ; duels gagnés par l'équipe attribués à Pacho
+Q11,2,1,oui,Jeu long au-dessus du pressing juste ; seconde citation (p. 86) attribuée à ROAD TO BUDAPEST p. 42-43 ; aucun exemple de gardien
+Q12,0,2,non,Fausse abstention : 047c461f hors des 20 candidats ; distingue correctement les passes longues d'Urbig et Courtois d'un but
+Q13,2,1,oui,Citation de Carling exacte ; interprétation (plus d'occasions de récupération) ajoutée sans appui
+Q14,2,2,,Abstention claire
+Q15,2,2,,Abstention claire

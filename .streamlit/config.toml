@@ -1,0 +1,12 @@
+# Thème sombre aux couleurs d'un terrain de football.
+[theme]
+base = "dark"
+primaryColor = "#2E9E5B"
+backgroundColor = "#0F1A14"
+secondaryBackgroundColor = "#17271D"
+textColor = "#E8F1EA"
+
+[client]
+# "none" : message générique dans le navigateur, détails dans la console seulement.
+# (false est déprécié et équivaut à "stacktrace", qui afficherait la trace Python.)
+showErrorDetails = "none"

@@ -1,0 +1,29 @@
+# Secrets : jamais dans l'image ; les clés sont passées au lancement avec --env-file.
+.env
+.env.*
+
+# Environnement local, Git, CI et caches
+.venv/
+.git/
+.github/
+.gitignore
+.claude/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+logs/
+
+# Modèles E5 et reranker : montés en volume au lancement (-v .cache:/app/.cache:ro)
+.cache/
+
+# Ancien index, données et résultats d'évaluation, documentation
+rag_store_before_7_2_1/
+*.md
+evaluation/
+docs/
+
+# Tests et fichiers Docker
+tests/
+Dockerfile
+.dockerignore

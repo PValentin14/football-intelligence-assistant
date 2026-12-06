@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.pytest_cache/
+rag_store/
+rag_store_before_7_2_1/
+.cache/embeddings/
+.cache/reranker/
+logs/
+
+# Corpus non redistribué (droits d'auteur) : voir documents/README.md.
+# Seules les métadonnées restent suivies.
+documents/raw/
+documents/processed/*
+!documents/processed/inspection_report.json
+
+# Résultats d'évaluation qui reproduisent des passages entiers du corpus ;
+# régénérés localement par retrieval_evaluation.py, e2e_evaluation.py et compare_retrieval.py.
+evaluation/evaluation_results*.json
+evaluation/retrieval_comparison.json
+evaluation/e2e_grading*.md
+
+.vscode/
+
+.vscode/

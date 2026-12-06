@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "document_id": "scouting_psg_5c5af709",
+      "title": "Scouting PSG",
+      "author": "Billy Carpenter",
+      "source": "Billy’s BBQ / Substack",
+      "url": "https://billycarpenter.substack.com/p/scouting-psg",
+      "date": "2026-05-29",
+      "season": "2025-2026",
+      "cleaning_profile": "substack",
+      "metadata_notes": [
+        "Date visible dans l'export ; URL canonique tirée des liens de commentaires. Saison inférée du contexte de fin de saison et de la date, à confirmer manuellement. Contributions de Jake / Set Piece Sicko et Bastian mentionnées dans le corps."
+      ],
+      "format": "md",
+      "original_path": "documents/raw/scouting_psg.md",
+      "access_level": "public",
+      "rights_note": "Public dans l'application ne signifie pas libre de droits. Droits d'utilisation et de redistribution à vérifier séparément.",
+      "sha256": "6c6d00441bbdbe9803b1222d9ba7608d223a88c7b0f6f3cfcd36915d95e1104b",
+      "manual_review_status": "pending",
+      "processed_path": "documents/processed/scouting_psg_5c5af709.md"
+    },
+    {
+      "document_id": "uefa_ldc_2025_2026_40880a10",
+      "title": "Technical Report 2025/26",
+      "author": null,
+      "source": "UEFA",
+      "url": null,
+      "date": null,
+      "season": "2025-2026",
+      "cleaning_profile": "generic",
+      "metadata_notes": [
+        "Titre et saison lus sur la couverture ; source indiquée par le corpus fourni. URL et date de publication non présentes dans les métadonnées inspectées."
+      ],
+      "format": "pdf",
+      "original_path": "documents/raw/uefa_ldc_2025_2026.pdf",
+      "access_level": "public",
+      "rights_note": "Public dans l'application ne signifie pas libre de droits. Droits d'utilisation et de redistribution à vérifier séparément.",
+      "sha256": "3f8bc604f7cfe4d0f941948c0ac6abe0e1149d682fedf53e7742b7e3e5cbf029",
+      "manual_review_status": "pending",
+      "processed_path": "documents/processed/uefa_ldc_2025_2026_40880a10.md",
+      "pages_path": "documents/processed/uefa_ldc_2025_2026_40880a10.pages.json"
+    },
+    {
+      "document_id": "vitinha_uefa_0da29b0e",
+      "title": "Champions League Performance Insights: Vitinha's magic under the microscope",
+      "author": "UEFA's game insights unit",
+      "source": "UEFA.com",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a0-1f65c82bbbf8-d1b7b89aaf71-1000--champions-league-performance-insights-vitinha-s-magic-under/",
+      "date": null,
+      "season": "2025-2026",
+      "cleaning_profile": "uefa",
+      "metadata_notes": [
+        "Date de publication absente ; les dates des articles recommandés ne sont pas utilisées. Saison étayée par les références médias 2025_26."
+      ],
+      "format": "md",
+      "original_path": "documents/raw/vitinha_uefa.md",
+      "access_level": "public",
+      "rights_note": "Public dans l'application ne signifie pas libre de droits. Droits d'utilisation et de redistribution à vérifier séparément.",
+      "sha256": "c85f4b7abdde613d38d83a421e387f759f574a0aa9d065b30a674e48dde0a9ce",
+      "manual_review_status": "pending",
+      "processed_path": "documents/processed/vitinha_uefa_0da29b0e.md"
+    }
+  ],
+  "inspections": {
+    "scouting_psg_5c5af709": {
+      "size_bytes": 109005,
+      "page_count": null,
+      "original_characters": 108193,
+      "processed_characters": 100801,
+      "sections": [
+        "Scouting PSG",
+        "I called in reinforcements to help me write a massive opposition report. Here are tactics, analytics, set pieces, selections, and how Arsenal can win the Champions League",
+        "🔵 Matchup overview",
+        "🔵 The players",
+        "I. The attack",
+        "👉 Ousmane Dembélé, forward",
+        "👉 Khvicha Kvaratskhelia, winger",
+        "👉 Bradley Barcola, winger",
+        "👉 Désiré Doué, winger",
+        "II. The midfield",
+        "👉 Vitinha, central midfielder",
+        "👉 João Neves, central midfielder",
+        "👉 Fabián Ruiz, central midfielder",
+        "👉 Warren Zaïre-Emery, central midfielder / right-back",
+        "III. The backline",
+        "👉 Achraf Hakimi, right-back",
+        "👉 Marquinhos, right CB",
+        "👉 Willian Pacho, left CB",
+        "👉 Nuno Mendes, left-back",
+        "👉 Matvei Safonov, keeper",
+        "👉 Substitutions",
+        "👉 Referee",
+        "🔵 In-possession",
+        "👉 First phase",
+        "👉 Consolidation phase",
+        "👉 The wide double-moves and underlaps",
+        "👉 Final third and chance creation",
+        "👉 Shot profile",
+        "🔵 Out-of-possession vulnerabilities",
+        "👉 Press",
+        "👉 Defending in the middle and defensive thirds",
+        "👉 Central carries and duels",
+        "👉 Rest shape, defensive transition and counterpress",
+        "👉 Restarts",
+        "👉 Wide defending",
+        "👉 Trailers",
+        "👉 Aerials and duels",
+        "🔵 Set pieces",
+        "**I. PSG’s offensive set pieces**",
+        "**👉 Corners**",
+        "**👉 Free kicks**",
+        "**👉 Throw-ins**",
+        "**II. PSG’s defensive set pieces**",
+        "**👉 Corners**",
+        "**👉 Counter strategies**",
+        "🔵 Game-state",
+        "🔵 Selections",
+        "🔵 Final thoughts, gameplan, and levers",
+        "**👉 Defensive levers (how we nullify):**",
+        "**👉 Attacking levers (how we score):**",
+        "**👉 Game-state / energy levers:**"
+      ],
+      "original_sections": [
+        "[Billy’s BBQ](https://billycarpenter.substack.com/)",
+        "Scouting PSG",
+        "I called in reinforcements to help me write a massive opposition report. Here are tactics, analytics, set pieces, selections, and how Arsenal can win the Champions League",
+        "🔵 Matchup overview",
+        "🔵 The players",
+        "I. The attack",
+        "👉 Ousmane Dembélé, forward",
+        "👉 Khvicha Kvaratskhelia, winger",
+        "👉 Bradley Barcola, winger",
+        "👉 Désiré Doué, winger",
+        "II. The midfield",
+        "👉 Vitinha, central midfielder",
+        "👉 João Neves, central midfielder",
+        "👉 Fabián Ruiz, central midfielder",
+        "👉 Warren Zaïre-Emery, central midfielder / right-back",
+        "III. The backline",
+        "👉 Achraf Hakimi, right-back",
+        "👉 Marquinhos, right CB",
+        "👉 Willian Pacho, left CB",
+        "👉 Nuno Mendes, left-back",
+        "👉 Matvei Safonov, keeper",
+        "👉 Substitutions",
+        "👉 Referee",
+        "🔵 In-possession",
+        "👉 First phase",
+        "👉 Consolidation phase",
+        "👉 The wide double-moves and underlaps",
+        "👉 Final third and chance creation",
+        "👉 Shot profile",
+        "🔵 Out-of-possession vulnerabilities",
+        "👉 Press",
+        "👉 Defending in the middle and defensive thirds",
+        "👉 Central carries and duels",
+        "👉 Rest shape, defensive transition and counterpress",
+        "👉 Restarts",
+        "👉 Wide defending",
+        "👉 Trailers",
+        "👉 Aerials and duels",
+        "🔵 Set pieces",
+        "**I. PSG’s offensive set pieces**",
+        "**👉 Corners**",
+        "**👉 Free kicks**",
+        "**👉 Throw-ins**",
+        "**II. PSG’s defensive set pieces**",
+        "**👉 Corners**",
+        "**👉 Counter strategies**",
+        "🔵 Game-state",
+        "🔵 Selections",
+        "🔵 Final thoughts, gameplan, and levers",
+        "**👉 Defensive levers (how we nullify):**",
+        "**👉 Attacking levers (how we score):**",
+        "**👉 Game-state / energy levers:**",
+        "Discussion about this post",
+        "Ready for more?"
+      ],
+      "empty_pages": [],
+      "pdf_metadata": null
+    },
+    "uefa_ldc_2025_2026_40880a10": {
+      "size_bytes": 82451912,
+      "page_count": 112,
+      "original_characters": 287179,
+      "processed_characters": 287013,
+      "sections": [
+        {
+          "title": "SEASON AT A GLANCE",
+          "printed_page": 4
+        },
+        {
+          "title": "INTRODUCTION",
+          "printed_page": 6
+        },
+        {
+          "title": "THE TEAMS",
+          "printed_page": 7
+        },
+        {
+          "title": "THE FINAL",
+          "printed_page": 8
+        },
+        {
+          "title": "MATCH STATS",
+          "printed_page": 15
+        },
+        {
+          "title": "WINNING COACH: LUIS ENRIQUE",
+          "printed_page": 16
+        },
+        {
+          "title": "TACTICAL ANALYSIS: ROAD TO BUDAPEST",
+          "printed_page": 22
+        },
+        {
+          "title": "AWARD WINNERS",
+          "printed_page": 62
+        },
+        {
+          "title": "TEAM OF THE SEASON",
+          "printed_page": 64
+        },
+        {
+          "title": "PLAYER OF THE SEASON",
+          "printed_page": 66
+        },
+        {
+          "title": "REVELATION OF THE SEASON",
+          "printed_page": 67
+        },
+        {
+          "title": "GOALS OF THE SEASON",
+          "printed_page": 68
+        },
+        {
+          "title": "TECHNICAL ANALYSIS",
+          "printed_page": 70
+        },
+        {
+          "title": "GOALSCORING",
+          "printed_page": 72
+        },
+        {
+          "title": "SET PLAYS",
+          "printed_page": 80
+        },
+        {
+          "title": "GOALKEEPING",
+          "printed_page": 86
+        },
+        {
+          "title": "FITNESS",
+          "printed_page": 94
+        },
+        {
+          "title": "COACHING DRILLS",
+          "printed_page": 102
+        },
+        {
+          "title": "ROLL OF HONOUR",
+          "printed_page": 108
+        }
+      ],
+      "original_sections": [
+        {
+          "title": "SEASON AT A GLANCE",
+          "printed_page": 4
+        },
+        {
+          "title": "INTRODUCTION",
+          "printed_page": 6
+        },
+        {
+          "title": "THE TEAMS",
+          "printed_page": 7
+        },
+        {
+          "title": "THE FINAL",
+          "printed_page": 8
+        },
+        {
+          "title": "MATCH STATS",
+          "printed_page": 15
+        },
+        {
+          "title": "WINNING COACH: LUIS ENRIQUE",
+          "printed_page": 16
+        },
+        {
+          "title": "TACTICAL ANALYSIS: ROAD TO BUDAPEST",
+          "printed_page": 22
+        },
+        {
+          "title": "AWARD WINNERS",
+          "printed_page": 62
+        },
+        {
+          "title": "TEAM OF THE SEASON",
+          "printed_page": 64
+        },
+        {
+          "title": "PLAYER OF THE SEASON",
+          "printed_page": 66
+        },
+        {
+          "title": "REVELATION OF THE SEASON",
+          "printed_page": 67
+        },
+        {
+          "title": "GOALS OF THE SEASON",
+          "printed_page": 68
+        },
+        {
+          "title": "TECHNICAL ANALYSIS",
+          "printed_page": 70
+        },
+        {
+          "title": "GOALSCORING",
+          "printed_page": 72
+        },
+        {
+          "title": "SET PLAYS",
+          "printed_page": 80
+        },
+        {
+          "title": "GOALKEEPING",
+          "printed_page": 86
+        },
+        {
+          "title": "FITNESS",
+          "printed_page": 94
+        },
+        {
+          "title": "COACHING DRILLS",
+          "printed_page": 102
+        },
+        {
+          "title": "ROLL OF HONOUR",
+          "printed_page": 108
+        }
+      ],
+      "empty_pages": [
+        2,
+        111,
+        112
+      ],
+      "pdf_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Adobe InDesign 21.4 (Macintosh)",
+        "producer": "Adobe PDF Library 18.0",
+        "creationDate": "D:20260810115230+01'00'",
+        "modDate": "D:20260810115318+01'00'",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "vitinha_uefa_0da29b0e": {
+      "size_bytes": 10229,
+      "page_count": null,
+      "original_characters": 10194,
+      "processed_characters": 6591,
+      "sections": [
+        "Champions League Performance Insights: Vitinha's magic under the microscope",
+        "Article summary",
+        "Article body",
+        "Creativity and composure",
+        "Coaching reflection: Solskjær on 'seeing pictures' like Vitinha"
+      ],
+      "original_sections": [
+        "Article summary",
+        "Article top media content",
+        "Article body",
+        "Creativity and composure",
+        "Coaching reflection: Solskjær on 'seeing pictures' like Vitinha",
+        "More like this"
+      ],
+      "empty_pages": [],
+      "pdf_metadata": null
+    }
+  },
+  "ignored_files": [],
+  "errors": [],
+  "review_note": "Extraction texte uniquement : images, tableaux complexes et vidéos nécessitent une vérification visuelle, sans OCR automatique."
+}

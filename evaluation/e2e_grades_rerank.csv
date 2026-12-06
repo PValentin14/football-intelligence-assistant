@@ -1,0 +1,16 @@
+question_id,exactitude,fidelite,source_correcte,commentaire
+Q01,1,1,oui,Calme invitation de la pression et scan justes ; 1v1 et précision des passes absents ; texte de l'article attribué à Solskjær
+Q02,2,2,oui,563 touches et 476 passes : exact
+Q03,1,1,oui,3 contre 2 et patience justes ; passage 9eb8a4b5 reçu mais non utilisé (Safonov peu impliqué) ; partie Nuno Mendes absente ; point 3 (Doué et Kvara) détourné et présenté comme citation ; raisonnement sur le choix des adversaires ajouté
+Q04,2,2,oui,Conseil de Solskjær exact avec citation
+Q05,2,2,oui,1.42 et 1.86 m/s et 31 % exacts
+Q06,2,2,oui,0.44 par 90 exact
+Q07,0,0,non,Fiche Kvaratskhelia (f7f4e55c) toujours pas reçue malgré le reranker ; conseils de défense de Paris contre le Bayern présentés comme conseils contre Kvaratskhelia qui joue à Paris ; invention
+Q08,2,2,oui,Forces et limites fidèles à la fiche Vitinha classée en tête ; 109 passes absentes (passage non reçu)
+Q09,2,1,oui,Passeur résistant mais pas porteur : juste ; conclusion finale (privilégier les passes rapides) déduite sans appui
+Q10,2,1,oui,Fiche scouting complète et contre face au Bayern retrouvé (c7d6a9ca) ; tendance à suivre le ballon absente ; duels et discipline collective de l'équipe attribués à Pacho seul
+Q11,2,2,oui,Jeu long au-dessus du pressing avec citations exactes ; aucun exemple de gardien cité alors qu'Urbig est dans le passage
+Q12,0,1,non,Fausse abstention : 047c461f hors des 20 candidats ; affirme que le rapport ne cite aucun but alors que les passages reçus mentionnent les buts de Kane et Valverde
+Q13,2,1,oui,Citation de Carling exacte ; trois conséquences ajoutées (récupérer plus vite et forcer les défenseurs à se replier) sans appui
+Q14,2,2,,Abstention claire
+Q15,2,2,,Abstention claire

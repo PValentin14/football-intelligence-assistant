@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "index_signature": {
+    "model": "intfloat/multilingual-e5-small",
+    "dimension": 384,
+    "chunk_count": 172,
+    "file_hashes": {
+      "index.faiss": "d6d0a83be18f5d9bd690d4ce8d42a06a8a5c04270c3ecf9cefbeabeb5ad8f11b",
+      "chunks.json": "f3ca7002b706a1d4e06b78cd45879d6bb17b375bc892bd9a987e3e080784fdfa"
+    },
+    "document_fingerprints": {
+      "documents/manifest.json": "b15fe0bec617b54227ec93088b51d2a0ccd6cde7852ed01cfe95c0cce64c0fe1",
+      "documents/processed/scouting_psg_5c5af709.md": "42e3d4027761e2d4ceea53d68dd300c1bddb458d213011e70cf5ff773a0b9300",
+      "documents/raw/scouting_psg.md": "6c6d00441bbdbe9803b1222d9ba7608d223a88c7b0f6f3cfcd36915d95e1104b",
+      "documents/processed/uefa_ldc_2025_2026_40880a10.md": "03bb330b8dfcf07cd782c60c3503e71d187bcd7da9fc3190e01fdb9e588b5766",
+      "documents/raw/uefa_ldc_2025_2026.pdf": "3f8bc604f7cfe4d0f941948c0ac6abe0e1149d682fedf53e7742b7e3e5cbf029",
+      "documents/processed/uefa_ldc_2025_2026_40880a10.pages.json": "ee5d0d6d8e6a68f17f4a3f5e8fed93ae2cd357fc28daa4b20e5c3d6e8eb4c8be",
+      "documents/processed/vitinha_uefa_0da29b0e.md": "3af6bc3d8aa34cc9d81018432fd6f376ff8721b35651273f2b7b6a767d8f1db7",
+      "documents/raw/vitinha_uefa.md": "c85f4b7abdde613d38d83a421e387f759f574a0aa9d065b30a674e48dde0a9ce"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "original_question_id": "Q01",
+      "question": "Pourquoi Vitinha résiste-t-il au pressing selon l’analyse UEFA ?",
+      "category": "vitinha",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "54fcd314434fd9f08a081427"
+      ],
+      "reading_hint": "invites pressure",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "54fcd314434fd9f08a081427",
+          "6c1248cf5926ca1e902741af",
+          "4405717d7c75f0c0bc89393a",
+          "65664485b61d17484140c5a7"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : sources UEFA uniquement (Billy Carpenter exclu). Réponse : Selon l'UEFA, Vitinha résiste au pressing grâce à son calme et à sa lecture du jeu : il scanne en permanence, lit la pression et se replace pour se rendre disponible, allant jusqu'à inviter le pressing pour attirer les adversaires et libérer de l'espace. Sa qualité en 1v1 et la précision de ses passes lui permettent en outre de garder le ballon et de trouver des solutions dans les espaces réduits.",
+        "validated_at": "2026-11-05T18:10:19.375766+00:00"
+      }
+    },
+    {
+      "question_id": "Q02",
+      "original_question_id": "Q02",
+      "question": "Combien de touches et de passes réussies Vitinha compte-t-il après les cinq premières journées ?",
+      "category": "vitinha",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "b5d6ef1de9c8efb4a10c12c1"
+      ],
+      "reading_hint": "563",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "b5d6ef1de9c8efb4a10c12c1"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : corpus entier (aucune source citée). Réponse : Après les cinq premières journées, Vitinha compte 563 touches de balle et 476 passes réussies, deux totaux qu'aucun autre joueur n'atteint.",
+        "validated_at": "2026-11-06T15:06:12.919679+00:00"
+      }
+    },
+    {
+      "question_id": "Q03",
+      "original_question_id": "Q04",
+      "question": "Pourquoi Vitinha décroche-t-il près des défenseurs centraux dans la construction ?",
+      "category": "vitinha",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "54fcd314434fd9f08a081427"
+      ],
+      "reading_hint": "3v2",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "54fcd314434fd9f08a081427",
+          "e3cc959d7e6a312e004421c0",
+          "d5dcc3d343dcec5e98d3d93f",
+          "9eb8a4b5164d4a844e050d77"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : corpus entier (aucune source citée), scouting inclus. Réponse : Selon l'analyse UEFA, Vitinha décroche à côté des défenseurs centraux pour créer un 3 contre 2 à la relance. Selon le scouting, il compense aussi la faible implication de Safonov dans la construction et couvre le poste de central excentré quand Nuno Mendes monte.",
+        "validated_at": "2026-11-06T15:06:14.112177+00:00"
+      }
+    },
+    {
+      "question_id": "Q04",
+      "original_question_id": "Q06",
+      "question": "Quel exercice Solskjær conseille-t-il aux jeunes pour apprendre à scanner avant de recevoir ?",
+      "category": "vitinha",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "4405717d7c75f0c0bc89393a"
+      ],
+      "reading_hint": "warm-up",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "4405717d7c75f0c0bc89393a"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : propos de Solskjær, toutes sources. Réponse : Solskjær conseille des échauffements et des exercices techniques où les joueurs doivent regarder par-dessus leur épaule avant de recevoir le ballon, afin de prendre l'habitude de scanner avant son arrivée.",
+        "validated_at": "2026-11-06T15:06:15.411904+00:00"
+      }
+    },
+    {
+      "question_id": "Q05",
+      "original_question_id": "Q09",
+      "question": "Comment Billy Carpenter compare-t-il la vitesse de jeu du PSG et d’Arsenal ?",
+      "category": "scouting_statistiques",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "9b2053adbe150d2d354284fc"
+      ],
+      "reading_hint": "1.42",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "9b2053adbe150d2d354284fc"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : document scouting_psg (Billy Carpenter). Réponse : Billy Carpenter présente le PSG comme l'équipe au jeu le plus lent de la Ligue des champions (1,42 m/s de vitesse directe) et Arsenal comme la 6e plus rapide (1,86 m/s). Sur les séquences de passes, le tempo d'Arsenal est 31 % plus rapide que celui du PSG.",
+        "validated_at": "2026-11-06T15:06:16.568500+00:00"
+      }
+    },
+    {
+      "question_id": "Q06",
+      "original_question_id": "Q12",
+      "question": "Quel taux de conversion des récupérations hautes en buts est attribué au PSG ?",
+      "category": "scouting_statistiques",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "9b2053adbe150d2d354284fc",
+        "041a2117d8805a32ed8c7ccc"
+      ],
+      "reading_hint": "0.44",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "041a2117d8805a32ed8c7ccc",
+          "9b2053adbe150d2d354284fc"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : corpus entier (aucune source citée). Réponse : Le PSG convertit ses récupérations hautes en buts à hauteur de 0,44 par 90 minutes, le taux le plus élevé de la Ligue des champions.",
+        "validated_at": "2026-11-06T15:06:17.615467+00:00"
+      }
+    },
+    {
+      "question_id": "Q07",
+      "original_question_id": "Q13",
+      "question": "Quels conseils sont proposés pour défendre contre Kvaratskhelia ?",
+      "category": "scouting_joueurs",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "f7f4e55ce75a9dba29ec7a8a"
+      ],
+      "reading_hint": "deny the cutback",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "f7f4e55ce75a9dba29ec7a8a"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : corpus entier (aucune source citée). Réponse : Il faut empêcher à tout prix son crochet suivi d'une frappe, l'orienter le long de la ligne et jamais vers l'intérieur sur son pied droit, rester patient sans se jeter et doubler le marquage près de la touche quand il conduit le ballon. Il faut aussi l'obliger à défendre, attaquer son poteau et faire courir en permanence le latéral dans son angle mort.",
+        "validated_at": "2026-11-06T15:06:18.549640+00:00"
+      }
+    },
+    {
+      "question_id": "Q08",
+      "original_question_id": "Q15",
+      "question": "Quelles forces et limites le scouting attribue-t-il aux passes de Vitinha ?",
+      "category": "scouting_joueurs",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "dd306cd446c99428da0a91c9"
+      ],
+      "reading_hint": "Not as dynamic a passer",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "dd306cd446c99428da0a91c9",
+          "9eb8a4b5164d4a844e050d77"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : document scouting_psg (sources UEFA exclues). Réponse : Le scouting lui attribue des passes résistantes au pressing, une excellente distribution, du jeu long et des passes en profondeur, avec 109 passes réussies par match de Ligue 1 et des feintes de corps pour ouvrir des lignes. Ses limites sont le pied gauche, les centres et les coups de pied arrêtés, et il est moins dynamique à la passe quand il n'est pas sous pression.",
+        "validated_at": "2026-11-06T15:06:19.582509+00:00"
+      }
+    },
+    {
+      "question_id": "Q09",
+      "original_question_id": "Q17",
+      "question": "Quelles différences le scouting fait-il entre les passes et les conduites de Fabián Ruiz sous pression ?",
+      "category": "scouting_joueurs",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "5f7133703937a31ef3c6c12e"
+      ],
+      "reading_hint": "carrier/dribbler",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "5f7133703937a31ef3c6c12e"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : document scouting_psg. Réponse : Le scouting juge Fabián Ruiz généralement résistant au pressing comme passeur et pour protéger le ballon, avec une bonne distribution sous pression, mais pas comme porteur ou dribbleur. Il représente donc une menace moindre pour conduire le ballon dans l'espace.",
+        "validated_at": "2026-11-06T15:06:20.486728+00:00"
+      }
+    },
+    {
+      "question_id": "Q10",
+      "original_question_id": null,
+      "question": "Quels sont les points forts et les points faibles de Willian Pacho selon les documents ?",
+      "category": "multi_documents",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [],
+      "reading_hint": null,
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "075f5dd51a8761772ee6d4fb",
+          "ebd0d066ef74127fff9ed8e7",
+          "94616c73da7a4bdcb4f4a26f",
+          "c7d6a9cadb15c4ce1bf925b7"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : corpus entier. Réponse : Le scouting lui reconnaît comme points forts les duels aériens, la défense en un contre un et face au dribble, le placement, les tacles et les contres ainsi que la passe du pied gauche sous pression, et le rapport UEFA cite en exemple un de ses contres contre le Bayern. Ses points faibles sont la conduite de balle sous pression, la distribution et les passes progressives ou par-dessus la défense, ainsi que sa tendance à suivre le ballon et son joueur, qui peut le sortir de sa position.",
+        "validated_at": "2026-11-06T15:06:21.385529+00:00"
+      }
+    },
+    {
+      "question_id": "Q11",
+      "original_question_id": "Q20",
+      "question": "Quelle alternative aux passes courtes les gardiens utilisent-ils face au pressing haut ?",
+      "category": "rapport_uefa",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "101c4eb2db18b4dbc493d0e0"
+      ],
+      "reading_hint": "GOING LONGER",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "101c4eb2db18b4dbc493d0e0",
+          "f86bf9423777daa34fd0ea5f",
+          "c864fe763fad30e070575b42",
+          "7523edf704eb73ab2adb47f5",
+          "0b9cc8ce7faadd748c31489c",
+          "a44f7fa06e2409f84aada919",
+          "c82c98690770c975c60fdc99",
+          "d839d3bb080f89a166fc3268"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : corpus entier (aucune source citée) ; passage retenu si le jeu long du gardien est lié à la pression adverse. Réponse : Face au pressing haut, des gardiens jouent long plutôt que court : ils passent au-dessus de la pression, derrière la défense adverse. Le rapport cite notamment Urbig, Courtois, Raya et Safonov.",
+        "validated_at": "2026-11-06T15:06:22.268922+00:00"
+      }
+    },
+    {
+      "question_id": "Q12",
+      "original_question_id": "Q21",
+      "question": "Quel joueur inscrit le but de plus longue distance et à quelle distance selon le rapport ?",
+      "category": "rapport_uefa",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "047c461f93508c6c43692100"
+      ],
+      "reading_hint": "35.8",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "047c461f93508c6c43692100"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : rapport technique UEFA. Réponse : Selon le rapport, Arda Güler (Real Madrid) inscrit le but de plus longue distance de la saison, à 35,8 m, contre le Bayern en quart de finale retour.",
+        "validated_at": "2026-11-06T15:06:23.202245+00:00"
+      }
+    },
+    {
+      "question_id": "Q13",
+      "original_question_id": "Q24",
+      "question": "Pourquoi Chris Carling insiste-t-il sur l’intensité des courses sans ballon ?",
+      "category": "rapport_uefa",
+      "suggested_answerability": "answerable",
+      "reading_candidates": [
+        "65506df7ed638db452e06b06"
+      ],
+      "reading_hint": "out-of-possession intensity",
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "answerable",
+        "relevant_chunk_ids": [
+          "65506df7ed638db452e06b06"
+        ],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : propos de Chris Carling, rapport technique UEFA. Réponse : Pour Chris Carling, c'est la mesure la plus importante : elle indique si les joueurs savent presser et effectuer la transition à haute vitesse dans les courts instants qui suivent la perte du ballon. Dans un grand championnat européen, le rapport entre courses sans ballon et avec ballon était le meilleur prédicteur de succès parmi les données de course.",
+        "validated_at": "2026-11-06T15:06:24.090322+00:00"
+      }
+    },
+    {
+      "question_id": "Q14",
+      "original_question_id": "Q25",
+      "question": "Quel est le salaire mensuel net exact de Vitinha selon ces trois documents ?",
+      "category": "sans_reponse_connue",
+      "suggested_answerability": "unknown",
+      "reading_candidates": [],
+      "reading_hint": null,
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "unanswerable",
+        "relevant_chunk_ids": [],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : les trois documents. Réponse : Les trois documents n'indiquent pas le salaire de Vitinha. Cela ne dit rien de ce salaire en dehors de ce corpus.",
+        "validated_at": "2026-11-06T15:06:25.142083+00:00"
+      }
+    },
+    {
+      "question_id": "Q15",
+      "original_question_id": "Q26",
+      "question": "Quel est le menu alimentaire quotidien détaillé de João Neves selon ces documents ?",
+      "category": "sans_reponse_connue",
+      "suggested_answerability": "unknown",
+      "reading_candidates": [],
+      "reading_hint": null,
+      "candidate_warning": "Suggestions automatiques de lecture, jamais une vérité terrain.",
+      "annotation": {
+        "status": "validated",
+        "answerability": "unanswerable",
+        "relevant_chunk_ids": [],
+        "judgments_complete": true,
+        "annotator": "Valentin",
+        "notes": "Périmètre : les trois documents. Réponse : Les documents ne décrivent pas le menu alimentaire de João Neves. Cela ne dit rien de son alimentation en dehors de ce corpus.",
+        "validated_at": "2026-11-06T15:06:26.036360+00:00"
+      }
+    }
+  ]
+}

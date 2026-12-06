@@ -1,0 +1,16 @@
+question_id,exactitude,fidelite,source_correcte,commentaire
+Q01,1,1,oui,Calme et invitation de la pression justes ; 1v1 et espaces réduits absents ; texte de l'article attribué à Solskjær ; line-breaking traduit par passe décisive ; triangles de jeu inventés
+Q02,2,2,oui,563 touches et 476 passes : exact
+Q03,1,1,oui,3v2 juste ; partie scouting attendue (Safonov et couverture de Nuno Mendes) absente car passages non reçus ; invitation de la pression présentée comme raison du décrochage : extrapolation
+Q04,2,2,oui,Exercice de Solskjær exact
+Q05,2,2,oui,1.42 et 1.86 m/s et tempo 31 % : exact
+Q06,2,2,oui,0.44 but par 90 minutes : exact
+Q07,0,0,non,Section scouting sur Kvaratskhelia non reçue ; pas d'abstention ; conseils inventés à partir de passages sur la défense en général (Arsenal et PSG)
+Q08,2,1,non,Forces et limites complètes ; press-resistant passing attribué à l'article UEFA ; statistique UEFA mêlée à une question sur le scouting ; citations au format chunk_id ; 109 passes et feintes absentes
+Q09,2,2,oui,Passeur résistant mais pas porteur : exact et fidèle
+Q10,1,2,oui,Listes du scouting exactes ; tendance à suivre le ballon absente ; aspect multi-documents absent (contre de Pacho dans le rapport UEFA non reçu)
+Q11,2,2,oui,Jeu long au-dessus de la pression avec Urbig Courtois et Raya : sourcé ; Safonov absent ; la reformulation a trouvé les bons passages alors que la recherche brute échouait
+Q12,0,2,non,Abstention à tort : le passage p. 77 (Arda Güler 35.8 m) n'a pas été reçu ; rien d'inventé
+Q13,2,2,oui,Citation exacte de Chris Carling p. 97-98
+Q14,2,2,,Abstention claire sans salaire inventé
+Q15,2,2,,Abstention claire sans menu inventé

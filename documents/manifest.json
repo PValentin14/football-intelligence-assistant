@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "document_id": "scouting_psg_5c5af709",
+      "title": "Scouting PSG",
+      "author": "Billy Carpenter",
+      "source": "Billy’s BBQ / Substack",
+      "url": "https://billycarpenter.substack.com/p/scouting-psg",
+      "date": "2026-05-29",
+      "season": "2025-2026",
+      "cleaning_profile": "substack",
+      "metadata_notes": [
+        "Date visible dans l'export ; URL canonique tirée des liens de commentaires. Saison inférée du contexte de fin de saison et de la date, à confirmer manuellement. Contributions de Jake / Set Piece Sicko et Bastian mentionnées dans le corps."
+      ],
+      "format": "md",
+      "original_path": "documents/raw/scouting_psg.md",
+      "access_level": "public",
+      "rights_note": "Public dans l'application ne signifie pas libre de droits. Droits d'utilisation et de redistribution à vérifier séparément.",
+      "sha256": "6c6d00441bbdbe9803b1222d9ba7608d223a88c7b0f6f3cfcd36915d95e1104b",
+      "manual_review_status": "pending",
+      "processed_path": "documents/processed/scouting_psg_5c5af709.md"
+    },
+    {
+      "document_id": "uefa_ldc_2025_2026_40880a10",
+      "title": "Technical Report 2025/26",
+      "author": null,
+      "source": "UEFA",
+      "url": null,
+      "date": null,
+      "season": "2025-2026",
+      "cleaning_profile": "generic",
+      "metadata_notes": [
+        "Titre et saison lus sur la couverture ; source indiquée par le corpus fourni. URL et date de publication non présentes dans les métadonnées inspectées."
+      ],
+      "format": "pdf",
+      "original_path": "documents/raw/uefa_ldc_2025_2026.pdf",
+      "access_level": "public",
+      "rights_note": "Public dans l'application ne signifie pas libre de droits. Droits d'utilisation et de redistribution à vérifier séparément.",
+      "sha256": "3f8bc604f7cfe4d0f941948c0ac6abe0e1149d682fedf53e7742b7e3e5cbf029",
+      "manual_review_status": "pending",
+      "processed_path": "documents/processed/uefa_ldc_2025_2026_40880a10.md",
+      "pages_path": "documents/processed/uefa_ldc_2025_2026_40880a10.pages.json"
+    },
+    {
+      "document_id": "vitinha_uefa_0da29b0e",
+      "title": "Champions League Performance Insights: Vitinha's magic under the microscope",
+      "author": "UEFA's game insights unit",
+      "source": "UEFA.com",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a0-1f65c82bbbf8-d1b7b89aaf71-1000--champions-league-performance-insights-vitinha-s-magic-under/",
+      "date": null,
+      "season": "2025-2026",
+      "cleaning_profile": "uefa",
+      "metadata_notes": [
+        "Date de publication absente ; les dates des articles recommandés ne sont pas utilisées. Saison étayée par les références médias 2025_26."
+      ],
+      "format": "md",
+      "original_path": "documents/raw/vitinha_uefa.md",
+      "access_level": "public",
+      "rights_note": "Public dans l'application ne signifie pas libre de droits. Droits d'utilisation et de redistribution à vérifier séparément.",
+      "sha256": "c85f4b7abdde613d38d83a421e387f759f574a0aa9d065b30a674e48dde0a9ce",
+      "manual_review_status": "pending",
+      "processed_path": "documents/processed/vitinha_uefa_0da29b0e.md"
+    }
+  ]
+}
